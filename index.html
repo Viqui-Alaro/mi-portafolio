@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viqui Alaro | Software Lead</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <style>
+        body { transition: background-color 0.3s, color 0.3s; }
+        .gradient-text { 
+            background: linear-gradient(90deg, #2563eb, #9333ea); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-[#0b0f1a] text-slate-900 dark:text-slate-100">
+
+    <nav class="fixed w-full top-0 z-50 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-[#0b0f1a]/80">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tighter text-slate-900 dark:text-white">
+                viquialaro<span class="text-blue-600">.tech</span>
+            </span>
+            
+            <div class="flex items-center space-x-6">
+                <a href="#inicio" class="hidden md:block hover:text-blue-600 dark:hover:text-blue-400 font-medium">Inicio</a>
+                <a href="#contacto" class="hidden md:block hover:text-blue-600 dark:hover:text-blue-400 font-medium">Contacto</a>
+                <button id="theme-toggle" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 transition-all hover:scale-110">
+                    <span id="theme-icon-light" class="hidden dark:block">🌙</span>
+                    <span id="theme-icon-dark" class="block dark:hidden">☀️</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="pt-32 pb-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1">
+            <h2 class="text-blue-600 dark:text-blue-400 font-bold tracking-widest uppercase text-xs mb-4">Bienvenido a mi portafolio</h2>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight text-slate-900 dark:text-white">
+                Soy <span class="gradient-text">Viqui Alaro</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-semibold mb-6 text-slate-700 dark:text-slate-300">
+                Desarrolladora Mobile & Software Lead
+            </p>
+            <p class="text-lg mb-10 text-slate-600 dark:text-slate-400 leading-relaxed max-w-lg">
+                Licenciada en Informática (UMSA) con experiencia liderando proyectos estratégicos en el Servicio de Impuestos Nacionales.
+            </p>
+            
+            <div class="flex flex-wrap gap-4">
+                <a href="CV - ALARO MAMANI VIQUI.pdf" download class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-bold transition-all shadow-lg shadow-blue-500/30 flex items-center">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v4a2 2 0 002 2h12a2 2 0 002-2v-4M7 10l5 5m0 0l5-5m-5 5V3"></path></svg>
+                    Descarga mi CV
+                </a>
+            </div>
+        </div>
+        
+        <div class="order-1 md:order-2 flex justify-center">
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-[2.5rem] blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                <div class="relative w-72 h-72 md:w-80 md:h-80 rounded-[2.5rem] overflow-hidden border-4 border-white dark:border-slate-800 shadow-2xl">
+                    <img src="ViquiFoto.jpg" alt="Viqui Alaro" class="w-full h-full object-cover transform transition duration-500 hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 px-6 max-w-4xl mx-auto">
+        <div class="bg-slate-50 dark:bg-slate-900/50 p-8 md:p-12 rounded-[2.5rem] border border-slate-200 dark:border-slate-800 shadow-xl">
+            <h2 class="text-3xl font-bold mb-2 text-slate-900 dark:text-white">¿Tienes un proyecto en mente?</h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-8 font-medium">Gracias por tu mensaje. Te contactaré a la brevedad posible.</p>
+            
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Tu nombre*" class="w-full p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    <input type="text" placeholder="Compañía / Escuela" class="w-full p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-500 transition">
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="email" placeholder="Email*" class="w-full p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    <input type="tel" placeholder="Núm. Telefónico*" class="w-full p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-500 transition">
+                </div>
+                <textarea placeholder="Motivo de contacto*" rows="4" class="w-full p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                <button class="w-full py-4 bg-slate-900 dark:bg-blue-600 text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-lg">ENVIAR MENSAJE</button>
+            </form>
+        </div>
+    </section>
+
+    <a href="https://wa.me/59177758547" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center">
+        <svg width="28" height="28" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg>
+    </a>
+
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        // Aplicar preferencia guardada al cargar
+        if (localStorage.getItem('theme') === 'light') {
+            html.classList.remove('dark');
+        }
+    </script>
+</body>
+</html>
